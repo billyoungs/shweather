@@ -1,0 +1,24 @@
+{
+  "name": "shweather",
+  "version": "v1.3.0",
+  "description": "上海气象局官方公开数据查询：天气实况、5日预报、逐小时实况、生活指数、空气质量AQI、气象预警、雷达图/卫星云图、上海10区气温、昨日官方气温实况",
+  "license": "非商业使用许可（禁止商用），详见 LICENSE",
+  "data_source": {
+    "base": "http://smb.shweather.cn:5678/smb/Home/",
+    "owner": "上海市气象局",
+    "auth": "无需 API Key（公开 JSON 接口）"
+  },
+  "constraints": {
+    "allowed_hosts": ["smb.shweather.cn"],
+    "no_data_output": "官方接口无响应/返回空/解析失败时统一输出 {\"状态\": \"无数据\", ...}，禁止启用任何替代数据源",
+    "yesterday_stations": ["58362", "58367", "58462"],
+    "yesterday_note": "官方'昨天气温实况'仅发布徐家汇/宝山/松江三站"
+  },
+  "requirements": {
+    "python": "3.7+（仅标准库）",
+    "curl": "必需（官方服务器对 urllib 的 HTTP/1.1 请求会挂起）"
+  },
+  "scripts": {
+    "main": "scripts/shweather.py"
+  }
+}
