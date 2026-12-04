@@ -2,7 +2,7 @@
 
 纯 Python 标准库 + `curl` 封装上海气象局官网使用的公开 JSON 接口，无需任何 API Key 或密钥。
 
-**版本**：v1.4.0（2026-12-04）
+**版本**：v1.4.1（2026-12-04）
 
 ## 数据源唯一性约束（硬性）
 
@@ -89,6 +89,7 @@ python3 /任意路径/shweather/scripts/shweather.py today 宝山
 
 ## 变更历史
 
+- v1.4.1：修复 AgentScope.io 上传校验——`plugin.json` 补充必填 `id` 字段（kebab-case 唯一标识，取值 `shweather`），满足平台 manifest 校验。
 - v1.4.0：新增 AgentScope.io / Agent Plugins 平台兼容——根目录新增 `plugin.json`（Agent Plugins 1.0.0 manifest），并新增 `skills/shweather/` 兼容目录（`SKILL.md` + `scripts/`），实现跨平台可移植分发；原技能结构保留不变。
 - v1.3.0：数据源约束全面收紧——`ALLOWED_HOSTS` 白名单在 `get()` 层强制校验（非官方域名直接拒绝）；新增 `SourceError` + `need()` 统一包装，所有命令失败时输出标准 `{"状态": "无数据", ...}`；`yesterday` 非徐家汇/宝山/松江三站直接返回"无数据"（不发请求）；`districts` 单站失败独立标记为"无数据"；新增 `--version` 输出。
 - v1.2.0：新增数据源唯一性约束（ALLOWED_HOSTS 域名白名单 + SourceError + need() 统一无数据输出）；全部命令走 need() 包装；districts 单站失败不影响其他站；yesterday 非三站直接返回"无数据"。

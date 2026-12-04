@@ -1,6 +1,6 @@
 {
   "name": "shweather",
-  "version": "v1.4.0",
+  "version": "v1.4.1",
   "description": "上海气象局官方公开数据查询：天气实况、5日预报、逐小时实况、生活指数、空气质量AQI、气象预警、雷达图/卫星云图、上海10区气温、昨日官方气温实况",
   "license": "非商业使用许可（禁止商用），详见 LICENSE",
   "data_source": {
