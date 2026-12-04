@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """shweather - 上海气象局公开数据接口查询工具
 数据源: http://smb.shweather.cn:5678/smb/Home/  (无 Key, GET, JSON)
-版本:   v1.4.1
+版本:   v1.4.2
 
 数据源唯一性约束（硬性）:
   1. 只允许访问上海气象局官方接口域名 smb.shweather.cn（ALLOWED_HOSTS 白名单，非白名单直接拒绝）。
@@ -36,7 +36,7 @@ import sys
 import urllib.parse
 import urllib.parse as _urlparse
 
-VERSION = "v1.4.1"
+VERSION = "v1.4.2"
 
 # 数据源唯一性：仅允许上海气象局官方域名
 ALLOWED_HOSTS = ("smb.shweather.cn",)

@@ -2,7 +2,10 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "id": "shweather",
   "name": "shweather",
-  "version": "1.4.1",
+  "version": "1.4.2",
+  "entry": {
+    "backend": "plugin_entry.py"
+  },
   "description": "上海市气象局官方公开数据查询（天气实况、5日预报、逐小时实况、生活指数、空气质量AQI、气象预警、雷达图/卫星云图、上海10区气温、昨日官方气温实况）。数据源唯一性约束：仅访问 smb.shweather.cn，采集不到统一输出\"无数据\"，禁止任何替代数据源。",
   "author": {
     "name": "Bill Yang"
